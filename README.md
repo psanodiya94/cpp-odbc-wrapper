@@ -449,3 +449,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 ---
 
 **Made with ❤️ for the C++ community**
+
+## Author
+
+Created and maintained by [Pradumn Sanodiya](https://github.com/psanodiya94).
